@@ -1,8 +1,8 @@
-strContent = File được hoàn thành bởi <b><i>TùngAoV TV</i></b>.\n<color=#FF0000>Youtuber</color>: <b><i>TùngAoV TV</i></b>.\n<color=#00BFFF>Telegram</color>: Skill File TùngAoV TV.\n\nĐể được hỗ trợ, vui lòng nhắn qua <color=#00BFFF>Telegram</color>.\nĐể tiếp tục vào game trải nghiệm, hãy nhấn "Đã hiểu"\n
+strContent = File được hoàn thành bởi \<b>\<i>TẤN TRÍ AOV\</i>\</b>.\n\<color=#FFD700>Youtuber\</color>: \<b>\<i>Tấn Trí AOV\</i>\</b>.\n\<color=#00BFFF>Telegram\</color>: Tấn Trí AOV.\n\nĐể được hỗ trợ, vui lòng liên hệ qua \<color=#00BFFF>Telegram\</color>.\nChúc bạn trải nghiệm game vui vẻ!\n
 hasCancelBtn = true
 onConfirm = nil
-onCancel = https://youtube.com/@tungmodaov2
+onCancel = [https://www.youtube.com/@tantriaov](https://www.youtube.com/@tantriaov)
 confirmStr = Đã hiểu
-cancelStr = Youtube Channel
-titleStr = File Trải Nghiệm by YTB: <b><i>TùngAoV TV</i></b>
+cancelStr = Kênh YouTube
+titleStr = \<color=#FFD700>\<b>\<i>TẤN TRÍ AOV\</i>\</b>\</color>
 isShowCloseBtn = true
